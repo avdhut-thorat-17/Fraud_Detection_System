@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'bentoml'
+    metrics_path: '/metrics'
+    static_configs:
+      # host.docker.internal allows the Docker container to reach BentoML running locally on your Mac
+      - targets: ['host.docker.internal:3000']

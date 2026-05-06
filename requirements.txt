@@ -1,0 +1,30 @@
+# Streaming
+kafka-python
+
+# ML
+scikit-learn
+xgboost
+lightgbm
+pandas
+numpy
+imbalanced-learn
+
+# Experiment Tracking
+wandb
+
+# Model Serving
+bentoml
+
+# Monitoring
+arize
+
+# Orchestration
+prefect
+
+# Caching
+redis
+
+# Utilities
+python-dotenv
+httpx
+loguru
