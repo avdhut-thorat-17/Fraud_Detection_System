@@ -2,7 +2,7 @@ import os, pandas as pd
 from loguru import logger
 
 try:
-    from arize.api import Client
+    from arize.pandas.logger import Client
     from arize.utils.types import ModelTypes, Environments, Schema
     HAS_ARIZE = True
 except ImportError:
@@ -12,7 +12,7 @@ SPACE_KEY = os.getenv('ARIZE_SPACE_KEY')
 API_KEY   = os.getenv('ARIZE_API_KEY')
 
 if HAS_ARIZE and SPACE_KEY and API_KEY and 'your_' not in SPACE_KEY:
-    client = Client(space_key=SPACE_KEY, api_key=API_KEY)
+    client = Client(space_id=SPACE_KEY, api_key=API_KEY)
 else:
     client = None
     logger.warning("Arize API keys not found, invalid, or SDK version mismatch. Monitoring disabled.")
