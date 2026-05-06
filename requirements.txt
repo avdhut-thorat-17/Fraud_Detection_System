@@ -28,3 +28,6 @@ redis
 python-dotenv
 httpx
 loguru
+
+# Testing
+pytest
