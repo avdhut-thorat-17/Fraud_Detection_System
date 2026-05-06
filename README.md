@@ -27,7 +27,8 @@ Before you begin, ensure you have the following installed:
 2. [Docker & Docker Compose](https://docs.docker.com/get-docker/)
 3. Account on [Arize AI](https://arize.com/) (for model monitoring)
 4. Account on [Weights & Biases](https://wandb.ai/) (for experiment tracking)
-
+5. Dataset link : https://www.kaggle.com/datasets/kartik2112/fraud-detection
+ 
 ---
 
 ## 🚀 Setup & Installation
